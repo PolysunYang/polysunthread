@@ -50,11 +50,18 @@ h3{font-size:20px}
 .hero p{color:#c8d8e6;font-size:18px;max-width:540px;margin-bottom:30px}
 .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
 .hero-art{position:relative;height:360px;display:grid;place-items:center}
-.hero-photo{position:absolute;background:#fff;border-radius:16px;padding:10px;box-shadow:0 20px 50px rgba(0,0,0,.28);overflow:hidden}
-.hero-photo img{width:100%;height:100%;object-fit:contain;display:block}
-.hero-photo-1{width:240px;height:240px;left:8%;top:18%}
-.hero-photo-2{width:180px;height:180px;right:6%;top:6%}
-.hero-photo-3{width:150px;height:150px;right:14%;bottom:4%}
+.hero-banner{position:relative;width:100%;height:100%;border-radius:16px;overflow:hidden;box-shadow:0 22px 55px rgba(0,0,0,.38);background:#fff}
+.hero-banner .banner-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:bannerFx 12s infinite}
+.hero-banner .slide-1{animation-delay:0s}
+.hero-banner .slide-2{animation-delay:4s}
+.hero-banner .slide-3{animation-delay:8s}
+@keyframes bannerFx{0%{opacity:0}2%{opacity:1}31%{opacity:1}35%{opacity:0}100%{opacity:0}}
+.hero-banner .banner-dots{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:8px}
+.hero-banner .banner-dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.55);animation:dotFx 12s infinite}
+.hero-banner .banner-dots i:nth-child(1){animation-delay:0s}
+.hero-banner .banner-dots i:nth-child(2){animation-delay:4s}
+.hero-banner .banner-dots i:nth-child(3){animation-delay:8s}
+@keyframes dotFx{0%,33%{background:#fff}36%,100%{background:rgba(255,255,255,.55)}}
 
 /* stat strip */
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px;border-top:1px solid rgba(255,255,255,.15);padding-top:30px}
