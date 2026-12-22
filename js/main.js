@@ -47,7 +47,7 @@ function headerHTML(active) {
     return `<a href="${href}" class="${active === label ? 'active' : ''}">${label}</a>`;
   }).join("");
   return `<header class="site-header"><div class="container header-inner">
-    <a href="index.html" class="brand"><img src="images/logo.jpg" alt="PolySun" class="brand-logo">Poly<span>Sun</span></a>
+    <a href="index.html" class="brand"><img src="images/logo.jpg" alt="POLYSUN" class="brand-logo"><span class="brand-word">POLY<span>SUN</span></span></a>
     <nav class="nav" id="nav">${links}<a href="contact.html" class="nav-cta">Get a quote</a></nav>
     <button class="menu-toggle" id="menuToggle" aria-label="Menu">&#9776;</button>
   </div></header>`;
