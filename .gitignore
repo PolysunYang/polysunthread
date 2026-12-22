@@ -1,4 +1,11 @@
 # Local temporary / tooling files
-_edgeprofile/
+_edgeprofile*/
+_ep-*/
 _shot*.png
 _crop*.png
+_v_*.png
+_verify_*.html
+_dom*.txt
+_dom*.html
+_gen_data.py
+products_raw.json
