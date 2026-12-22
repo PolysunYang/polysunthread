@@ -35,5 +35,5 @@ All product data lives in `PRODUCTS` inside `js/main.js`. Edit it there — the 
 
 ## Notes
 - The email form uses `mailto:` — it opens the visitor's email app instead of sending from the server. For a real form backend, connect a free service such as Formspree or Netlify Forms.
-- Product photos are stored locally in `images/` (downloaded from the original site). To change a photo, replace the corresponding file in `images/` or edit the `PRODUCT_IMAGES` map in `js/main.js`. To add a product, add an entry to `PRODUCTS` and an image to `images/`.
+- Product photos are loaded from the original site (www.polysunthread.com) via the `PRODUCT_IMAGES` map in `js/main.js`. To change a photo, edit the ID in that map. To add a product, add an entry to `PRODUCTS` and an ID to `PRODUCT_IMAGES`. The `images/` folder holds local backups of the same photos.
 - Content is based on www.polysunthread.com. Make sure you own or have permission to use the text and images before publishing.
