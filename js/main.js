@@ -1,7 +1,7 @@
 /* PolySun site — shared header/footer, product listing & detail, nav dropdown */
 /* Product data is loaded from products-data.js (PRODUCTS) */
 
-const CATEGORIES = ["All", "High Tenacity", "Bonded Thread", "Sewing Thread", "Bag Closing", "Embroidery", "Elastic Thread", "Specialty"];
+const CATEGORIES = ["All", "Sewing Thread", "High Tenacity", "Bag Closing"];
 
 function esc(s) {
   return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
