@@ -11,36 +11,6 @@ const PRODUCTS = [
     table: {"Specifications": "20/2, 20/3, 40/2, 60/3", "Material": "Polyester / Nylon", "Supply": "Cones, custom packing available"}
   },
   {
-    id: "p109",
-    name: "Sewing thread kits for home sewing",
-    category: "Sewing Thread",
-    specs: "Various specifications",
-    img: "109",
-    desc: "Sewing thread kits for home sewing — premium quality thread from PolySun, with reliable strength, consistent quality and fast worldwide shipment.",
-    apps: ["Garment sewing", "Industrial sewing", "Export markets"],
-    table: {"Specifications": "Various specifications", "Material": "Polyester / Nylon", "Supply": "Cones, custom packing available"}
-  },
-  {
-    id: "p110",
-    name: "Handmade Sewing Kits",
-    category: "Sewing Thread",
-    specs: "Various specifications",
-    img: "110",
-    desc: "Handmade Sewing Kits — premium quality thread from PolySun, with reliable strength, consistent quality and fast worldwide shipment.",
-    apps: ["Garment sewing", "Industrial sewing", "Export markets"],
-    table: {"Specifications": "Various specifications", "Material": "Polyester / Nylon", "Supply": "Cones, custom packing available"}
-  },
-  {
-    id: "p111",
-    name: "DIY Sewing Handwork Sewing Kits",
-    category: "Sewing Thread",
-    specs: "Various specifications",
-    img: "111",
-    desc: "DIY Sewing Handwork Sewing Kits — premium quality thread from PolySun, with reliable strength, consistent quality and fast worldwide shipment.",
-    apps: ["Garment sewing", "Industrial sewing", "Export markets"],
-    table: {"Specifications": "Various specifications", "Material": "Polyester / Nylon", "Supply": "Cones, custom packing available"}
-  },
-  {
     id: "p119",
     name: "40/2 Sewing Thread to Iran",
     category: "Sewing Thread",
