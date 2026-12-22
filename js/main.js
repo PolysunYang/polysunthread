@@ -58,7 +58,7 @@ function footerHTML() {
     <div class="footer-grid">
       <div><h5>PolySun Thread</h5><p>JIANGYIN POLYSUN CO., LTD — a trusted manufacturer and trader delivering premium textile solutions to global markets.</p></div>
       <div><h5>Explore</h5><a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html">About Us</a><a href="news.html">News</a><a href="contact.html">Contact</a></div>
-      <div><h5>Products</h5><a href="products.html">High Tenacity Thread</a><a href="products.html">Bonded Thread</a><a href="products.html">Bag Closing Thread</a><a href="products.html">Embroidery Thread</a></div>
+      <div><h5>Products</h5><a href="products.html?cat=Sewing Thread">Sewing Thread</a><a href="products.html?cat=High Tenacity">High Tenacity Thread</a><a href="products.html?cat=Bag Closing">Bag Closing Thread</a></div>
       <div><h5>Contact</h5><a href="mailto:yang@polysunthread.com">yang@polysunthread.com</a><a href="tel:+8613812593955">+86-13812593955</a><p>Jiangyin Wanda Plaza, No.317 West Renmin Rd, Jiangyin, Jiangsu, China</p></div>
     </div>
     <div class="footer-bottom">&copy; ${new Date().getFullYear()} JIANGYIN POLYSUN CO., LTD. All rights reserved.</div>
@@ -104,10 +104,13 @@ function renderProductGrid(targetId, filter = "All") {
 function initFilters() {
   const bar = document.getElementById("filters");
   if (!bar) return;
-  bar.innerHTML = CATEGORIES.map((c, i) => {
+  const initial = new URLSearchParams(location.search).get("cat");
+  const startCat = CATEGORIES.includes(initial) ? initial : "All";
+  bar.innerHTML = CATEGORIES.map(c => {
     const count = c === "All" ? PRODUCTS.length : PRODUCTS.filter(p => p.category === c).length;
-    return `<button class="filter ${i === 0 ? 'active' : ''}" data-cat="${esc(c)}">${esc(c)} <span class="cnt">${count}</span></button>`;
+    return `<button class="filter ${c === startCat ? 'active' : ''}" data-cat="${esc(c)}">${esc(c)} <span class="cnt">${count}</span></button>`;
   }).join("");
+  if (startCat !== "All") renderProductGrid("productGrid", startCat);
   bar.addEventListener("click", e => {
     const btn = e.target.closest(".filter");
     if (!btn) return;
@@ -141,7 +144,8 @@ function renderDetail() {
         <a class="btn btn-primary" href="contact.html?subject=${encodeURIComponent(p.name)}">Request a sample &rarr;</a>
       </div>
     </div>`;
-  document.title = `${p.name} | PolySun Thread`;
+  if (typeof productSEO === "function") productSEO(p);
+  else document.title = `${p.name} | PolySun Thread`;
 }
 
 function initContact() {
