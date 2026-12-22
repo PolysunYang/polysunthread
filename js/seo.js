@@ -42,7 +42,7 @@ function baseSEO() {
     "name": "JIANGYIN POLYSUN CO., LTD",
     "alternateName": "PolySun Thread",
     "url": SEO_BASE,
-    "logo": SEO_IMG,
+    "logo": SEO_BASE + "images/logo.jpg",
     "email": "yang@polysunthread.com",
     "telephone": "+86-13812593955",
     "address": {

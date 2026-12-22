@@ -5,6 +5,9 @@ _shot*.png
 _crop*.png
 _v_*.png
 _verify_*.html
+_origin_home.html
+_logo_check.png
+_edge_logo*/
 _dom*.txt
 _dom*.html
 _gen_data.py
