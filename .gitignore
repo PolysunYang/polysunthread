@@ -1,0 +1,4 @@
+# Local temporary / tooling files
+_edgeprofile/
+_shot*.png
+_crop*.png
