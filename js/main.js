@@ -152,7 +152,7 @@ const PRODUCT_IMAGES = {
 
 function photoHTML(p) {
   const id = PRODUCT_IMAGES[p.id] || "252";
-  return `<img src="https://www.polysunthread.com/pic/big/${id}_0.jpg" alt="${esc(p.name)}" loading="lazy" onerror="this.style.display='none'">`;
+  return `<img src="images/${id}.jpg" alt="${esc(p.name)}" loading="lazy" onerror="this.onerror=null;this.src='https://www.polysunthread.com/pic/big/${id}_0.jpg'">`;
 }
 
 const CATEGORIES = ["All", "High Tenacity", "Bonded Thread", "Sewing Thread", "Bag Closing", "Embroidery", "Elastic Thread", "Specialty"];
